@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35706.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BusinessDataModel", "BusinessDataModel\BusinessDataModel.csproj", "{A0F511AA-5478-4363-A045-49FF733CD197}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RepositoryLayer", "DataAccessLayer\RepositoryLayer.csproj", "{80977C54-742E-4E61-B1E3-164B9E596DE3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AdminPanel", "AdminPanel\AdminPanel.csproj", "{F464E7E5-9023-4C4E-B312-02EC1F9DAD91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReportProject", "ReportProject\ReportProject.csproj", "{12A32183-6120-4C36-ABB4-9239ADDB5EF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0F511AA-5478-4363-A045-49FF733CD197}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0F511AA-5478-4363-A045-49FF733CD197}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0F511AA-5478-4363-A045-49FF733CD197}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0F511AA-5478-4363-A045-49FF733CD197}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{80977C54-742E-4E61-B1E3-164B9E596DE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80977C54-742E-4E61-B1E3-164B9E596DE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80977C54-742E-4E61-B1E3-164B9E596DE3}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{80977C54-742E-4E61-B1E3-164B9E596DE3}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{F464E7E5-9023-4C4E-B312-02EC1F9DAD91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F464E7E5-9023-4C4E-B312-02EC1F9DAD91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F464E7E5-9023-4C4E-B312-02EC1F9DAD91}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{F464E7E5-9023-4C4E-B312-02EC1F9DAD91}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{12A32183-6120-4C36-ABB4-9239ADDB5EF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12A32183-6120-4C36-ABB4-9239ADDB5EF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12A32183-6120-4C36-ABB4-9239ADDB5EF4}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{12A32183-6120-4C36-ABB4-9239ADDB5EF4}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3AAB38AF-DFEC-4878-B2F1-60E0324F47DD}
+		VisualSVNWorkingCopyRoot = .
+	EndGlobalSection
+EndGlobal

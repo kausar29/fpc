@@ -1,0 +1,1 @@
+(this["webpackJsonp@coreui/coreui-free-react-admin-template"]=this["webpackJsonp@coreui/coreui-free-react-admin-template"]||[]).push([[126],{2137:function(e,t,c){"use strict";c.r(t);t.default=function(){}}}]);

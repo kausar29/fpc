@@ -1,0 +1,51 @@
+// If you want to override variables do it here
+// @import "variables";
+
+// Import CoreUI styles
+@import "~@coreui/coreui/scss/coreui.scss";
+
+// // Some temp fixes
+// @import "fixes";
+
+// // If you want to add something do it here
+// @import "custom";
+.lnndaO {
+    white-space: pre-line !important;
+  }
+
+
+  .custom-modal-width {
+   
+    max-width: 900px !important; /* Makes sure it stays responsive */
+  }
+  
+
+  .table-1 {
+    width: 100%;
+    
+    border-collapse: collapse; /* Ensures borders are collapsed */
+    border:1px solid#ccc;
+  }
+  
+  .table-1 thead {
+    background-color: #3c8dbc;
+    color:white;
+  }
+  
+  .table-1 th, .table-1 td {
+    padding: 8px;
+    text-align: left;
+    font-size: 13px;
+    text-align: center;
+  }
+  
+  .table-1 td {
+    border-bottom: 1px solid #ccc;
+    font-weight: 500;;
+    font-size: 12px;
+  }
+  
+  .table-1 tbody tr:hover {
+    //background-color: #f1f1f1; /* Light gray hover effect */
+  }
+  

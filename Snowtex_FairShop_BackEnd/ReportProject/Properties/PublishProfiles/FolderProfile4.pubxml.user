@@ -1,0 +1,1437 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>E:\ERP\ReportPublish</_PublishTargetUrl>
+    <History>True|2022-09-17T06:48:33.9630840Z;True|2022-09-17T12:47:15.0461579+06:00;True|2022-09-17T12:42:12.1620861+06:00;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/AspNet.ScriptManager.bootstrap.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/AspNet.ScriptManager.jQuery.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Cutting/LinewiseCutting/LinewiseCutting.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/de/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/EnvDTE.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/es/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/fr/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/it/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ja/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ko/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.FriendlyUrls.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNet.Web.Optimization.WebForms.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.MSXML.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.Common.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.DataVisualization.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.Design.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.ProcessingObjectModel.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WebDesign.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WebForms.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ReportViewer.WinForms.dll">
+      <publishTime>09/15/2022 11:38:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ScriptManager.MSAjax.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ScriptManager.WebForms.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.SqlServer.Types.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/Microsoft.VisualStudio.OLE.Interop.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.VisualStudio.Shell.Interop.8.0.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.VisualStudio.Shell.Interop.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.VisualStudio.TextManager.Interop.8.0.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.VisualStudio.TextManager.Interop.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>09/15/2022 11:38:16</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/pt/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/QRCoder.dll">
+      <publishTime>09/15/2022 11:38:16</publishTime>
+    </File>
+    <File Include="bin/ReportProject.dll">
+      <publishTime>09/17/2022 12:47:12</publishTime>
+    </File>
+    <File Include="bin/ReportProject.pdb">
+      <publishTime>09/17/2022 12:47:12</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Win32.Primitives.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Globalization.Calendars.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.ZipFile.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Http.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Net.Sockets.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Threading.Tasks.Extensions.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>09/15/2022 11:38:13</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/ru/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/SqlServerTypes/x64/msvcr120.dll">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="bin/SqlServerTypes/x64/SqlServerSpatial140.dll">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="bin/SqlServerTypes/x86/msvcr120.dll">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="bin/SqlServerTypes/x86/SqlServerSpatial140.dll">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="bin/stdole.dll">
+      <publishTime>04/28/2022 07:27:13</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>09/15/2022 11:38:12</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>09/15/2022 11:38:17</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHS/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.Common.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.DataVisualization.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.Design.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WebDesign.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WebForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zh-CHT/Microsoft.ReportViewer.WinForms.resources.dll">
+      <publishTime>09/15/2022 11:38:15</publishTime>
+    </File>
+    <File Include="bin/zxing.dll">
+      <publishTime>09/15/2022 11:38:17</publishTime>
+    </File>
+    <File Include="bin/zxing.presentation.dll">
+      <publishTime>09/15/2022 11:38:17</publishTime>
+    </File>
+    <File Include="Bundle.config">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Cutting/BundleSticker/BundleStickerGenerate.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/BundleSticker/dsBundleStickerGenerate.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/BundleSticker/dsBundleStickerGenerate.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/BundleSticker/GenerateReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingIssue/CuttingIssue.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingIssue/Cuttingissue.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingIssue/Cuttingissue.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingIssue/Cuttingissue.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingMainStock/CuttingMainStock.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingMainStock/CuttingMainstock.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingMainStock/dsCuttingMainstock.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingMainStock/dsCuttingMainstock.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStock/CuttingStock.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStock/Cuttingstock.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStock/Cuttingstock.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStock/Cuttingstock.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStockIssue/CuttingStockIssue.aspx">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStockIssue/CuttingStockIssueReport.rdlc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStockIssue/ds_CuttingStockIssue.xsc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="Cutting/CuttingStockIssue/ds_CuttingStockIssue.xss">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="Cutting/DailyCutting/DailyCutting.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyCutting/Dailycutting.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyCutting/Dailycutting.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyCutting/Dailycutting.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssue/DailyIssue.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssue/DailyIssueReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssue/dsDailyIssueRpt.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssue/dsDailyIssueRpt.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/BuyerWiseSummary.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/BuyerWiseSummary.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLineWise.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLinewise.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLinewise.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLinewise.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLineWiseM.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/DailyIssueLinewiseM.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/FloorWiseSummary.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/FloorWiseSummary.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/StyleWiseSummary.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/DailyIssueLineWise/StyleWiseSummary.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/JobSummary/dsJobSummary.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/JobSummary/dsJobSummary.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/JobSummary/Jobsummary.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/JobSummary/JobSummaryReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/LinewiseCutting/LineWiseCutting.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/LinewiseCutting/LinewiseCutting.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/LinewiseCutting/LinewiseCutting.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/LinewiseCutting/LinewiseCutting.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfo.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfo.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfo.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfoPage.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfoSize.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/MarkerInfo/MarkerInfoSize.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/StockSummaryReport/ds_StockSummaryReport.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/StockSummaryReport/ds_StockSummaryReport.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/StockSummaryReport/StockSummary.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Cutting/StockSummaryReport/StockSummaryRpt.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Default.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="dsStyle.xsc">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="dsStyle.xss">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="Error.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="Finishing/ChallanDelivery/ChallanDelivery.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanDelivery/Challandelivery.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanDelivery/Challandelivery.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanDelivery/Challandelivery.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanGatePass/ChallanGatePass.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanGatePass/ChallangatePass.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanGatePass/ChallangatePass.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanGatePass/ChallangatePass.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanTruckAccompany/ChallanTruckAccompany.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanTruckAccompany/ChallanTruckaccompany.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanTruckAccompany/ChallanTruckaccompany.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ChallanTruckAccompany/ChallanTruckaccompany.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyDetais/DateWisePolyDetails.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyDetais/DatewisePolyDetails.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyDetais/DatewisePolyDetails.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyDetais/DatewisePolyDetails.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyEfficiency/DateWisePolyEfficiency.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyEfficiency/DatewisePolyEfficiency.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyEfficiency/DatewisePolyEfficiency.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyEfficiency/DatewisePolyEfficiency.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyHourly/DateWisePolyHourly.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyHourly/DatewisePolyHourly.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyHourly/DatewisePolyHourly.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/DateWisePolyHourly/DatewisePolyHourly.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/MusokChallan/ds_MusokChallanBuyerInfo.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/MusokChallan/ds_MusokChallanBuyerInfo.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/MusokChallan/MusokChallan.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/MusokChallan/MusokChallanReport.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSticker/dsPackingStickerGenerate.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSticker/dsPackingStickerGenerate.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSticker/generatePackingSticker.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSticker/GeneratePackingStickerReport.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSummary/PackingSummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSummary/Packingsummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSummary/Packingsummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PackingSummary/Packingsummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyDetails/dsPolyDetails.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyDetails/dsPolyDetails.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyDetails/PolyDetails.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyDetails/Polydetails.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyPackingSummary/dsPolyPackingSummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyPackingSummary/dsPolyPackingSummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyPackingSummary/PolyPackingSummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolyPackingSummary/PolypackingSummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolySummary/PolySummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolySummary/Polysummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolySummary/Polysummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PolySummary/Polysummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PoWisePoly/PoWisePoly.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PoWisePoly/Powisepoly.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PoWisePoly/Powisepoly.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/PoWisePoly/Powisepoly.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/SendFinishGoods/SendFinishGoods.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/SendFinishGoods/SendfinishGoods.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/SendFinishGoods/SendfinishGoods.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/SendFinishGoods/SendfinishGoods.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmentDetails/ShipmentDetails.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmentDetails/Shipmentdetails.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmentDetails/Shipmentdetails.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmentDetails/Shipmentdetails.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmetStatusViber/ShipmentStatusViber.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmetStatusViber/ShipmentStatusviber.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmetStatusViber/ShipmentStatusviber.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/ShipmetStatusViber/ShipmentStatusviber.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockBalance/WarehouseStockBalance.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockBalance/WarehousestockBalance.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockBalance/WarehousestockBalance.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockBalance/WarehousestockBalance.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockReceived/WarehouseStockReceived.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockReceived/WarehouseStockreceived.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockReceived/WarehouseStockreceived.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Finishing/WarehouseStockReceived/WarehouseStockreceived.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="IE/BuyerWiseStyleSMV/BuyerWiseStyleSMV.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/BuyerWiseStyleSMV/BuyerWiseStyleSMV.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/BuyerWiseStyleSMV/BuyerWiseStyleSMV.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/BuyerWiseStyleSMV/BuyerWiseStyleSMV.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineMachine.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineMachine.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineProduction.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineProduction.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineSummary.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/dsLineSummary.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/LinePaperLayout.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/LinePaperLayout/LinePaperLayout.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayout.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayout.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayoutMachine.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayoutMachine.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayoutProd.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMasterPaperLayoutProd.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMCFlowChartEven.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMCFlowChartEven.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMCFlowChartOdd.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/dsMCFlowChartOdd.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/MasterPaperLayout.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/MasterPaperLayout.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/MasterPaperLayoutVisual.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/MCFlowChart.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/MasterPaperLayout/MCFlowChart.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/ProcessBulletin/dsProcessbulletin.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/ProcessBulletin/dsProcessbulletin.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/ProcessBulletin/ProcessBulletin.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/ProcessBulletin/Processbulletin.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/RunningStyleFound/ds_RunningStyleFound.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/RunningStyleFound/ds_RunningStyleFound.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/RunningStyleFound/RunningStyleFound.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/RunningStyleFound/RunningStyleFoundReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/StyleWiseSeasonFind/dsStyleWiseSeason.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/StyleWiseSeasonFind/dsStyleWiseSeason.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/StyleWiseSeasonFind/StyleWiseseason.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/StyleWiseSeasonFind/StyleWiseSeasonReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/WeeklyShipmentSchedule/dsWeeklyShipmentSchedule.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/WeeklyShipmentSchedule/dsWeeklyShipmentSchedule.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/WeeklyShipmentSchedule/WeeklyShipmentSchedule.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="IE/WeeklyShipmentSchedule/WeeklyShipmentSchedule.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="NewItem.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseProduction.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseproduction.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseproduction.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseproduction.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseProductionInfo.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/JobWiseProduction/JobWiseProductionInfo.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/LineWiseStyleAccocation/dsLineWiseStyleAllocation.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/LineWiseStyleAccocation/dsLineWiseStyleAllocation.xsd">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/LineWiseStyleAccocation/dsLineWiseStyleAllocation.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/LineWiseStyleAccocation/LinewiseStyleAllocation.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/LineWiseStyleAccocation/LinewiseStyleAllocation.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/PlanningBoardDetailsFindings/apPlanningBoardDetailsFindings.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/PlanningBoardDetailsFindings/dsPlanningBoardDetailsFindings.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/PlanningBoardDetailsFindings/dsPlanningBoardDetailsFindings.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/PlanningBoardDetailsFindings/Rpt_Planning_board_details_findings.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/StyleWiseMachine/ds_StylewiseMachine.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/StyleWiseMachine/ds_StylewiseMachine.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/StyleWiseMachine/StyleWiseMachine.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Planning/StyleWiseMachine/StylewiseMachineRpt.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="PPC/DailyProductionWip/DailyProductionWIP.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DailyProductionWip/DailyProductionWipReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DailyProductionWip/dsDailyProductionWip.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DailyProductionWip/dsDailyProductionWip.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DateWiseProductionOutput/DateWiseProductionOutput.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DateWiseProductionOutput/DatewiseProductionOutput.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DateWiseProductionOutput/dsDateWiseProductionOutput.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/DateWiseProductionOutput/dsDateWiseProductionOutput.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionDataCheck/dsProductionDataCheck.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionDataCheck/dsProductionDataCheck.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionDataCheck/ProductionDataCheck.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionDataCheck/ProductionDataCheckReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionOutput/dsProductionOutput.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="PPC/ProductionOutput/dsProductionOutput.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="PPC/ProductionOutput/ProductionOutput.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="PPC/ProductionOutput/ProductionOutput.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="PPC/ProductionReportTrack/dsProductionReportTrack.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionReportTrack/dsProductionReportTrack.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionReportTrack/ProductionReportTrack.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ProductionReportTrack/ProductionReportTrack_Rpt.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ShipmentScheduleReport/dsShipmentSchedule.xsc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ShipmentScheduleReport/dsShipmentSchedule.xss">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ShipmentScheduleReport/ShipmentSchedule.aspx">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="PPC/ShipmentScheduleReport/ShipmentScheduleReport.rdlc">
+      <publishTime>09/15/2022 11:38:06</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseOrderSummary/BuyerSeasonWiseOrderSummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseOrderSummary/BuyerSeasonwiseOrderSummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseOrderSummary/BuyerSeasonwiseOrderSummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseOrderSummary/BuyerSeasonwiseOrderSummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseTotalQuantity/BuyerSeasonWiseTotalQuantity.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseTotalQuantity/BuyerSeasonWiseTotalQuantity.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseTotalQuantity/BuyerSeasonWiseTotalQuantity.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerSeasonWiseTotalQuantity/BuyerSeasonWiseTotalQuantity.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerWiseProductionSummary/BuyerWiseProductionSummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerWiseProductionSummary/BuyerwiseProductionSummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerWiseProductionSummary/BuyerwiseProductionSummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerWiseProductionSummary/BuyerwiseProductionSummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerwiseSeasonSummery/BuyerwiseSeasonSummery.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerwiseSeasonSummery/BuyerwiseSeasonSummery.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerwiseSeasonSummery/BuyerwiseSeasonSummery.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/BuyerwiseSeasonSummery/BuyerwiseSeasonSummery.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/FactoryWiseProjectionSummary/FactoryWiseProjectionSummary.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/FactoryWiseProjectionSummary/FactoryWiseProjectionSummary.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/FactoryWiseProjectionSummary/FactoryWiseProjectionSummary.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/FactoryWiseProjectionSummary/FactoryWiseProjectionSummary.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/PrintingSummary/PrintingSummarry.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/PrintingSummary/Printingsummarry.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/PrintingSummary/Printingsummarry.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/PrintingSummary/Printingsummarry.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderStatus/ProductionOrderStatus.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderStatus/ProductionOrderStatus.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderStatus/ProductionOrderStatus.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderStatus/ProductionOrderStatus.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderTrackHO/dsProductionOrderTrackHO.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderTrackHO/dsProductionOrderTrackHO.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderTrackHO/ProductionOrderTrackHO.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/ProductionOrderTrackHO/ProductionOrderTrackHOReport.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/WeeklyProjectionSummery/weeklyProjectionSummery.aspx">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/WeeklyProjectionSummery/WeeklyProjectionSummery.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/WeeklyProjectionSummery/WeeklyProjectionSummery.xsc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Production/WeeklyProjectionSummery/WeeklyProjectionSummery.xss">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Report1.rdlc">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.min.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.4.1.slim.min.map">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.8.3.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/DetailsView.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/Focus.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/GridView.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/Menu.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MenuStandards.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjax.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxApplicationServices.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxComponentModel.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxCore.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxGlobalization.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxHistory.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxNetwork.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxSerialization.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxTimer.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxWebForms.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/MSAjax/MicrosoftAjaxWebServices.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/SmartNav.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/TreeView.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/WebForms.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/WebParts.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="Scripts/WebForms/WebUIValidation.js">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="SqlServerTypes/readme.htm">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="SqlServerTypes/x64/msvcr120.dll">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="SqlServerTypes/x64/SqlServerSpatial140.dll">
+      <publishTime>09/15/2022 11:38:07</publishTime>
+    </File>
+    <File Include="SqlServerTypes/x86/msvcr120.dll">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="SqlServerTypes/x86/SqlServerSpatial140.dll">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="StoreRoom/GoodsReceived/dsGoodsReceived.xsc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GoodsReceived/dsGoodsReceived.xss">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GoodsReceived/GoodsReceived.aspx">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GoodsReceived/GoodsReceivedReport.rdlc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GrnReport/ds_GrnReport.xsc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GrnReport/ds_GrnReport.xss">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GrnReport/GrnReport.aspx">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/GrnReport/GrnRpt.rdlc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementSheetView.aspx">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementSheetView.rdlc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementSheetView.xsc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementSheetView.xss">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementsheetViewMaster.xsc">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="StoreRoom/RequirementSheetView/RequirementsheetViewMaster.xss">
+      <publishTime>09/15/2022 11:38:05</publishTime>
+    </File>
+    <File Include="ViewSwitcher.ascx">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>09/17/2022 12:47:12</publishTime>
+    </File>
+    <File Include="WebForm1.aspx">
+      <publishTime>09/15/2022 11:38:08</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

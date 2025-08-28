@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AdminPanel\\AdminPanel.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ReportProject\\ReportProject.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

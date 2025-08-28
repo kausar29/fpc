@@ -1,0 +1,12 @@
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\bin\Debug\net5.0\BusinessDataModel.deps.json
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\bin\Debug\net5.0\BusinessDataModel.dll
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\bin\Debug\net5.0\BusinessDataModel.pdb
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.csproj.AssemblyReference.cache
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.AssemblyInfoInputs.cache
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.AssemblyInfo.cs
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.csproj.CoreCompileInputs.cache
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.dll
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\BusinessDataModel.pdb
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\ref\BusinessDataModel.dll
+D:\Projects_2025\Fair_Shop_New\Snowtex_FairShop_BackEnd\BusinessDataModel\obj\Debug\net5.0\refint\BusinessDataModel.dll
